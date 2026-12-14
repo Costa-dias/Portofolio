@@ -1,6 +1,6 @@
 import { ReleaseVersion } from './ReleaseVersion';
 import { useEffect, useState, type ReactNode } from 'react';
-import { ArrowDown, ArrowUpRight, Download, Mail, BriefcaseBusiness, CalendarDays, Check, ChevronRight, Code2, Database, Github, GraduationCap, Linkedin, LockKeyhole, MapPin, Menu, Network, ShieldCheck, Sparkles, X } from 'lucide-react';
+import { ArrowDown, ArrowUpRight, Download, Mail, BriefcaseBusiness, CalendarDays, Check, ChevronRight, Code2, Database, Github, GraduationCap, Linkedin, LockKeyhole, MapPin, Menu, Network, ShieldCheck, X } from 'lucide-react';
 import { ProjectBehindScenes } from './ProjectBehindScenes';
 import { TurnoBehindScenes } from './TurnoBehindScenes';
 import { CASE_STUDIES } from './caseStudies';
