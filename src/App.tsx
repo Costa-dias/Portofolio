@@ -17,9 +17,7 @@ const featured: Project[] = [
 ];
 const complementary: Project[] = [
   { id: 'dashboard-financas', title: 'Dashboard Finanças', category: 'Controle financeiro pessoal', description: 'Lançamentos realizados e previstos, contas, transferências e importação revisada dos recebimentos do TurnoExtra.', url: 'https://dashboard-financas-rfv6.onrender.com/', tags: ['React', 'TypeScript', 'Dados locais'], icon: <Database /> },
-  { id: 'corretor-imoveis', title: 'Vitrine Imobiliária', category: 'Vitrine demonstrativa de imóveis', description: 'Layout original com fotografias, busca e fichas de imóveis fictícios. Apresentação pública sem dados ou contatos de corretor.', url: 'https://corretor-imoveis-frontend.onrender.com/', tags: ['React', 'JavaScript', 'Python'], icon: <BriefcaseBusiness /> },
   { id: 'radar-golpes', title: 'HUB — Radar de Golpes', category: 'Educação em segurança digital', description: 'Conteúdo organizado por tipo de golpe, fontes de consulta e quizzes com explicações para reconhecer sinais de alerta.', url: 'https://radar-de-golpes-hub.xadoondias.workers.dev/', tags: ['React', 'TypeScript', 'Cloudflare'], icon: <ShieldCheck /> },
-  { id: 'honey-bee', title: 'Honey Bee', category: 'Catálogo e orçamento de cestas', description: 'Catálogo digital, painel administrativo e preparação de uma mensagem de orçamento para revisão antes de abrir o WhatsApp.', url: 'https://honey-bee-catalogo.onrender.com/', tags: ['React', 'TypeScript', 'Supabase'], icon: <Sparkles /> },
 ];
 type Evidence = { problem: string; solution: string; flow: string[]; verification: string; links: { label: string; href: string }[]; post?: string; };
 const evidence: Record<string, Evidence> = {
