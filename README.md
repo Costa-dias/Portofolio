@@ -1,12 +1,12 @@
 # Portfólio — João Vitor
 
-**Versão 2.1.1 · atualizado em 07/11/2026**
+**Versão 2.1.2 · atualizado em 14/12/2026**
 
 ## Recursos da versão atual
 
 Portfólio profissional com apresentação padronizada dos projetos, capturas reais e currículo público em PDF.
 
-- Assistente, FraudLens, TurnoExtra, Dashboard e HUB apresentam problema, participação, decisão principal e evidências.
+- Os cinco projetos públicos são Assistente de TI, FraudLens, TurnoExtra, Dashboard Finanças e HUB — Radar de Golpes. Cada apresentação destaca problema, participação, decisão principal e evidências.
 - O currículo público usa apenas e-mail de contato e não contém telefone nem seção de objetivo profissional.
 - O Assistente é mostrado por captura de formulário sem dados pessoais ou relatos de OS. A aplicação e seus registros permanecem privados.
 
