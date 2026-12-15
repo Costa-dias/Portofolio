@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Metodologia de um estudo de caso de análise de processos de atendimento de ordens de serviço de TI.">
+<title>Case de análise de O.S. | João Vitor</title>
+<style>
+:root{color-scheme:dark;--bg:#100d15;--panel:#1b1622;--line:#393044;--text:#f4edf7;--muted:#b8adbf;--accent:#d4a5d2}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 Inter,system-ui,sans-serif}.wrap{width:min(940px,calc(100% - 36px));margin:auto;padding:64px 0}.eyebrow{color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-size:11px}h1{font-size:clamp(34px,6vw,56px);line-height:1.12;letter-spacing:-1.8px;margin:12px 0 20px}h2{font-size:23px;margin:38px 0 12px}p,li{color:var(--muted)}.lead{font-size:18px;max-width:780px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:24px;margin:22px 0}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.steps article{border-left:2px solid #91628f;padding:4px 0 4px 14px}.steps h3{margin:0 0 8px;font-size:16px}.steps p{font-size:13px;margin:0}.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.flow span{background:#292133;border:1px solid var(--line);border-radius:7px;padding:9px 12px;font-size:13px}.warning{border-left:3px solid var(--accent);padding:12px 16px;background:#201927;font-size:13px;color:var(--muted)}a{color:var(--accent)}footer{border-top:1px solid var(--line);margin-top:50px;padding-top:20px;font-size:13px}@media(max-width:650px){.wrap{padding:40px 0}.steps{grid-template-columns:1fr}h1{letter-spacing:-1px}}
+</style>
+</head>
+<body><main class="wrap">
+<p class="eyebrow">Estudo de caso · Análise de sistemas e processos</p>
+<h1>Análise do fluxo de atendimento de ordens de serviço de TI</h1>
+<p class="lead">Como transformar registros de suporte em uma visão estruturada do processo: entender a demanda, mapear etapas, medir indicadores e identificar oportunidades de melhoria.</p>
+<div class="panel"><strong>Status: metodologia em preparação</strong><p>Este estudo ainda não apresenta resultados quantitativos. A planilha operacional não está incluída nesta publicação. Indicadores reais só serão divulgados após tratamento dos dados, validação e autorização formal.</p></div>
+<h2>1. Qual é o problema analisado?</h2>
+<p>Registros de ordens de serviço guardam mais do que uma lista de tarefas: podem revelar quais tipos de solicitação aparecem com frequência, como o atendimento percorre as etapas e onde surgem atrasos ou recorrências. O objetivo é organizar essas informações para apoiar decisões de processo — sem expor pessoas, setores sensíveis ou a instituição.</p>
+<h2>2. Como o processo será mapeado?</h2>
+<div class="panel"><div class="flow"><span>Solicitação registrada</span>→<span>Triagem</span>→<span>Diagnóstico</span>→<span>Execução</span>→<span>Teste/validação</span>→<span>Encerramento</span></div><p>O fluxo é uma representação inicial simplificada. O BPMN final deverá refletir o procedimento autorizado e incluir caminhos alternativos, como necessidade de encaminhamento, dependência de outra equipe, pendência de informação ou reabertura.</p></div>
+<h2>3. Quais indicadores serão avaliados?</h2>
+<div class="steps">
+<article><h3>Volume por categoria</h3><p>Quantidade e participação de cada tipo de solicitação, após padronização das categorias.</p></article>
+<article><h3>Tempo de resolução</h3><p>Diferença entre abertura e conclusão, somente quando os dois horários forem confiáveis e disponíveis.</p></article>
+<article><h3>Horários de pico</h3><p>Distribuição das aberturas por dia e faixa horária para observar concentração de demanda.</p></article>
+<article><h3>Recorrência</h3><p>Problemas semelhantes que voltam a aparecer, agrupados por descrição técnica não identificável.</p></article>
+<article><h3>Fila e pendências</h3><p>Chamados não concluídos, dependências e etapas em que o atendimento aguarda ação.</p></article>
+<article><h3>Oportunidades</h3><p>Possíveis ações de prevenção, documentação, padronização e melhoria do fluxo.</p></article>
+</div>
+<h2>4. Ferramentas e método</h2>
+<ul><li>Planilha como fonte original, após autorização de uso analítico.</li><li>SQLite para estruturar uma cópia anonimizada e praticar consultas SQL.</li><li>BPMN para documentar o fluxo do processo.</li><li>Dashboard para apresentar volume, distribuição e tempos com filtros.</li><li>Busca textual simples para relacionar descrições de problemas a soluções documentadas, sem IA generativa.</li></ul>
+<h2>5. Privacidade e limites</h2>
+<p class="warning">Nenhum nome de paciente, colaborador, solicitante, identificador de chamado, unidade, setor sensível, endereço de rede, credencial ou detalhe operacional será publicado. A publicação depende de autorização da instituição. Se não houver autorização, o case será demonstrado com dados sintéticos e identificados como fictícios.</p>
+<h2>6. Resultado esperado</h2>
+<p>Um mapa BPMN, um conjunto de indicadores reproduzíveis, consultas SQL documentadas, um painel demonstrativo e recomendações de melhoria vinculadas às evidências. Nenhuma redução de tempo ou ganho operacional será afirmado sem medição antes/depois.</p>
+<footer><a href="/">← Voltar ao portfólio</a> · João Vitor · Projeto de estudo em andamento</footer>
+</main></body></html>
