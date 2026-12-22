@@ -34,7 +34,7 @@
 - **Projetos em destaque:** cinco cards públicos existentes foram preservados.
 - **Estudos de caso:** texto do Assistente atualizado para a 4.0.1. Os registros de Honey Bee e Vitrine Imobiliária permanecem no arquivo de estudos, mas não foram adicionados aos cards nesta revisão.
 - **Currículo e capturas:** não alterados; não foram inventados novos dados profissionais nem substituídas capturas reais.
-- **Deploy:** o Render estático acompanha main com deploy automático. Conferir o build final após os commits desta revisão.
+- **Deploy:** o Render estático acompanha main com deploy automático. o build final da revisão documental foi concluído com status live em 22/12/2026.
 
 ## Preservação e escopo
 
