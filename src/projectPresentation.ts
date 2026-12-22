@@ -2,8 +2,8 @@ export const PROJECT_PRESENTATION: Record<string, { problem: string; participati
   'Assistente de TI': {
     problem: 'Reunir registros de atendimento, pendências e conhecimento técnico para apoiar a rotina de suporte.',
     participation: 'Parti das necessidades da minha rotina, defini campos e fluxos e validei o uso. O desenvolvimento utiliza apoio de IA, com revisão e ajustes a partir dos testes.',
-    decision: 'Manter o acesso privado e reunir OS, indicadores, pendências, casos atípicos e comandos na base de conhecimento. A consulta ao Gemini é opcional.',
-    evidence: 'Captura real sem dados pessoais, apresentação pública e demonstração com dados fictícios. Os registros de trabalho permanecem privados.',
+    decision: 'Manter o acesso privado e reunir OS, indicadores, pendências, casos atípicos e comandos na base de conhecimento. Na versão 4.0.1, a captura rápida e o mini chat registram anotações pendentes sem misturá-las às OS oficiais; a consulta ao Gemini continua opcional.',
+    evidence: 'Versão 4.0.1 publicada e validada pelo usuário no PC em 21/12/2026. A apresentação técnica documenta os recursos e limites; a demonstração usa dados fictícios e os registros de trabalho permanecem privados.',
   },
   'FraudLens': {
     problem: 'Ajudar uma pessoa a compreender os sinais de risco de um link antes de decidir abri-lo.',
