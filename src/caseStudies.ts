@@ -1,12 +1,12 @@
 export const CASE_STUDIES: Record<string, { repo?: string; origin: string; problem: string; decisions: string; example: string; validation: string; limits: string }> = {
   'Assistente de TI': {
     repo: 'projeto-web-ti-apresentacao',
-    origin: 'Nasceu de uma necessidade da minha rotina de suporte: consultar registros técnicos anteriores e relembrar procedimentos. O primeiro mecanismo usava uma planilha e o Claude; depois evoluiu para uma aplicação web independente com integração ao Gemini.',
-    problem: 'Encontrar atendimentos anteriores e reunir consultas e apoio de IA em um único ambiente de uso pessoal.',
-    decisions: 'React e TypeScript no frontend; Node.js e Express no backend, com autenticação Google, integração com planilha e consulta opcional ao Gemini. Também permite registrar e continuar ordens de serviço na OS Geral, consultar recorrências por local, acompanhar indicadores e organizar uma Base de Conhecimento sincronizada na mesma planilha. Dados são revisados antes da consulta à IA.',
-    example: 'Em um cenário fictício, uma busca por problema de impressão ajuda a localizar registros anteriores; a consulta à IA é opcional.',
-    validation: 'O desenvolvimento contou com apoio de IA, revisão e testes. A revisão mais recente corrigiu datas e filtros e tornou explícitas as limitações de registros incompletos.',
-    limits: 'Aplicação e registros são privados. A apresentação pública não disponibiliza código-fonte, dados ou acesso ao sistema.',
+    origin: 'Nasceu de uma necessidade real da rotina de suporte: consultar registros técnicos anteriores e relembrar procedimentos. Evoluiu de uma planilha com apoio de IA para uma aplicação web privada, com OS, conhecimento técnico, análise de recorrências e captura rápida.',
+    problem: 'Organizar atendimentos, pendências e conhecimento técnico sem depender de várias ferramentas desconectadas, mantendo os registros operacionais privados.',
+    decisions: 'React e TypeScript no frontend; Node.js e Express no backend; Google OAuth e Google Sheets como autenticação e armazenamento principal; Gemini opcional sob ação explícita e revisão de privacidade. A versão 4.0.1 inclui Captura Rápida, mini chat persistente e avisos internos para anotações pendentes, com conclusão e exclusão lógica separadas das OS oficiais.',
+    example: 'Em um cenário fictício, uma anotação rápida pode registrar um problema observado, permanecer como pendência e depois ser validada ou aproveitada como referência para uma OS. A demonstração pública usa dados fictícios.',
+    validation: 'A versão 4.0.1 foi publicada no Render em 21/12/2026 e validada pelo usuário no PC na mesma data. O registro de validação e os limites da entrega estão documentados no repositório privado.',
+    limits: 'Aplicação, código principal e registros são privados. A apresentação pública não disponibiliza acesso ao sistema nem dados reais. Notificações push com o PWA fechado não estão ativas; os avisos desta versão são exibidos dentro do aplicativo.',
   },
   'HUB — Radar de Golpes': {
     origin: 'Criado como complemento educativo ao FraudLens, para reunir orientações sobre golpes digitais e ajudar as pessoas a reconhecerem sinais de alerta.',
