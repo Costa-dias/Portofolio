@@ -11,7 +11,7 @@ const LINKEDIN = 'https://www.linkedin.com/in/joao-vitor-tec/';
 const NAV = [{ label: 'Projetos', href: '#projetos' }, { label: 'Sobre', href: '#sobre' }, { label: 'Formação', href: '#formacao' }, { label: 'Trajetória', href: '#trajetoria' }, { label: 'Currículo', href: '#curriculo' }, { label: 'Contato', href: '#contato' }];
 type Project = { id: string; title: string; category: string; description: string; url: string; tags: string[]; icon: ReactNode; };
 const featured: Project[] = [
-  { id: 'assistente-ti', title: 'Assistente de TI', category: 'Da rotina de suporte para uma aplicação', description: 'Um ambiente privado para registrar OS, acompanhar indicadores, consultar uma biblioteca técnica e apoiar o diagnóstico com IA opcional.', url: `${GITHUB}/projeto-web-ti-apresentacao`, tags: ['React', 'TypeScript', 'Node.js', 'Google Sheets', 'Gemini'], icon: <BriefcaseBusiness /> },
+  { id: 'assistente-ti', title: 'Assistente de TI', category: 'Da rotina de suporte para uma aplicação', description: 'Aplicação privada para OS, pendências, biblioteca técnica e análise de chamados. A versão 4.0.1 inclui captura rápida, mini chat persistente e avisos internos para anotações pendentes; Gemini permanece opcional.', url: `${GITHUB}/projeto-web-ti-apresentacao`, tags: ['React', 'TypeScript', 'Node.js', 'Google Sheets', 'Gemini'], icon: <BriefcaseBusiness /> },
   { id: 'fraudlens', title: 'FraudLens', category: 'Segurança digital com sinais explicados', description: 'Verificação de URLs que apresenta os sinais encontrados e a cobertura das fontes, sem transformar falta de informação em garantia de segurança.', url: 'https://fraudlens-code.onrender.com/', tags: ['React', 'Python', 'FastAPI', 'APIs de segurança'], icon: <ShieldCheck /> },
   { id: 'turnoextra', title: 'TurnoExtra', category: 'Organização de serviços e recebimentos', description: 'Agenda para plantões e serviços, com controle de recebimentos parciais, conflitos de horário e acompanhamento de cobranças.', url: 'https://gestao-de-plantao.onrender.com/', tags: ['React', 'TypeScript', 'IndexedDB', 'Web Crypto'], icon: <CalendarDays /> },
 ];
@@ -25,7 +25,7 @@ const evidence: Record<string, Evidence> = {
     problem: 'Consultar registros técnicos e relembrar procedimentos exigia alternar entre planilha e ferramentas de IA.',
     solution: 'Reuni busca local, registros de OS e consulta opcional ao Gemini em uma aplicação com acesso restrito.',
     flow: ['Registros técnicos', 'Busca e recorrências', 'IA após revisão'],
-    verification: 'A apresentação técnica e a publicação do projeto documentam sua origem, integrações e evolução. A demonstração abaixo usa dados fictícios e não acessa a base privada.',
+    verification: 'A versão 4.0.1 foi publicada no Render e validada pelo usuário no PC em 21/12/2026. A apresentação técnica documenta a evolução; a demonstração abaixo usa dados fictícios e não acessa a base privada.',
     links: [{ label: 'Apresentação técnica', href: `${GITHUB}/projeto-web-ti-apresentacao` }],
     post: 'https://www.linkedin.com/feed/update/urn:li:activity:7516202206690275328/',
   },
