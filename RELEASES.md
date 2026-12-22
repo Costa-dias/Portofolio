@@ -1,3 +1,10 @@
+## Revisão documental — 22/12/2026 (sem alteração de versão)
+
+- Corrigida a referência do README para refletir a versão 2.1.1 já registrada em package.json e src/release.ts.
+- Atualizados o card, o estudo de caso e a apresentação do Assistente de TI para a versão 4.0.1, publicada e validada no PC em 21/12/2026.
+- Registrada a revisão de encerramento dos projetos em docs/REVISAO_ENCERRAMENTO_2026-12-22.md.
+- Sem alteração funcional do portfólio, de currículo ou de capturas reais.
+
 ## 2.1.1 — 07/11/2026
 
 - Padroniza Assistente, FraudLens, TurnoExtra, Dashboard e HUB: problema, participação, decisão e evidências.
