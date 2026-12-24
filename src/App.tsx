@@ -104,6 +104,18 @@ function FeaturedProject({ project, index }: { project: Project; index: number }
 function Projects() {
   return <section id="projetos" className="section shell"><SectionTitle label="Projetos em foco" title="Problemas reais. Soluções em evolução." text="Três projetos que conectam minha rotina, meus estudos e a aplicação prática de tecnologia. Explore a origem, as decisões e os limites de cada um." />
     <div className="featured-list">{featured.map((p, i) => <FeaturedProject project={p} index={i} key={p.id} />)}</div>
+    <section className="os-case-preview" aria-labelledby="os-case-title">
+      <p className="eyebrow">Estudo de caso em desenvolvimento</p>
+      <h3 id="os-case-title">Análise de processos: atendimento de O.S.</h3>
+      <p>Transformação de registros operacionais de suporte em informação para entender a demanda, visualizar o fluxo de atendimento e identificar oportunidades de melhoria.</p>
+      <div className="os-case-grid">
+        <div><strong>1. Mapear</strong><span>Representar as etapas do chamado em um fluxo BPMN, da abertura ao encerramento.</span></div>
+        <div><strong>2. Medir</strong><span>Classificar chamados, calcular tempos quando houver horários confiáveis e observar períodos de maior demanda.</span></div>
+        <div><strong>3. Melhorar</strong><span>Identificar recorrências, gargalos e oportunidades de padronização com base nas evidências.</span></div>
+      </div>
+      <p className="os-case-note">Projeto em preparação. Nenhum dado institucional, identificação de pessoas ou indicador real é publicado nesta etapa. Resultados só serão apresentados após anonimização, validação e autorização.</p>
+      <a className="text-link" href="/case-analise-os/">Conhecer a metodologia <ArrowUpRight size={15} /></a>
+    </section>
     <div className="complementary"><div className="complementary-heading"><h3>Projetos complementares</h3><p>Outras aplicações que desenvolvi para explorar necessidades diferentes.</p></div><div className="complementary-grid">{complementary.map(p => <article id={p.id} className="small-project" key={p.id}><div className="small-project-heading"><span aria-hidden="true">{p.icon}</span><span>{p.category}</span></div><h4>{p.title}</h4><p>{p.description}</p><ul className="tags">{p.tags.map(t => <li key={t}>{t}</li>)}</ul><ProjectPresentation title={p.title} /><ProjectBehindScenes project={p.title} /><CaseStudy title={p.title} /><div className="small-project-links"><External href={p.url}>Abrir projeto</External>{CASE_STUDIES[p.title]?.repo && <External href={`${GITHUB}/${CASE_STUDIES[p.title].repo}`}>{p.id === 'corretor-imoveis' ? 'Apresentação' : 'Código'}</External>}</div></article>)}</div></div>
   </section>;
 }
